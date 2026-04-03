@@ -1,0 +1,107 @@
+# OS Files
+.DS_Store
+Thumbs.db
+*.log
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# IDE / Editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+dist-ssr/
+*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+.next/
+out/
+build/
+
+# Python / Backend
+__pycache__/
+backend/__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+backend/build/
+develop-eggs/
+backend/dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.pytest_cache/
+.coverage
+htmlcov/
+*.pid
+*.sock
+
+# Virtual Environments
+venv/
+env/
+ENV/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Environment Variables (Secrets)
+.env
+.env.*
+*.env
+backend/.env
+frontend/.env
+
+# Data / Database / Models
+data/
+chroma_db/
+backend/chroma_db/
+*.faiss
+*.pkl
+*.index
+*.db
+*.sqlite3
+*.sqlite
+backend/*.sqlite
+backend/checkpoints.sqlite
+backend/test_async.sqlite
+backend/test_checkpoints.sqlite
+
+# Media / Uploads
+*.pdf
+*.wav
+*.mp3
+*.mp4
+*.m4a
+
+# AI Models
+*.pt
+*.pth
+*.onnx
+*.weights
+
+# Others
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/

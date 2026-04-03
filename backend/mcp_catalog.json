@@ -1,0 +1,42 @@
+[
+  {
+    "id": "github-catalog",
+    "name": "Github Server",
+    "command": "npx",
+    "args": ["-y", "@modelcontextprotocol/server-github"],
+    "transport": "stdio",
+    "description": "Access repositories, issues, and pull requests on GitHub."
+  },
+  {
+    "id": "brave-search-catalog",
+    "name": "Brave Search",
+    "command": "npx",
+    "args": ["-y", "@modelcontextprotocol/server-brave-search"],
+    "transport": "stdio",
+    "description": "Power web searches with the privacy-focused Brave Search index."
+  },
+  {
+    "id": "filesystem-catalog",
+    "name": "Filesystem MCP",
+    "command": "npx",
+    "args": ["-y", "@modelcontextprotocol/server-filesystem", "."],
+    "transport": "stdio",
+    "description": "Read and write access to your local filesystem."
+  },
+  {
+    "id": "google-maps-catalog",
+    "name": "Google Maps",
+    "command": "npx",
+    "args": ["-y", "@modelcontextprotocol/server-google-maps"],
+    "transport": "stdio",
+    "description": "Integrate Google Maps for navigation and location searches."
+  },
+  {
+    "id": "sequential-thinking-catalog",
+    "name": "Sequential Thinking",
+    "command": "npx",
+    "args": ["-y", "@modelcontextprotocol/server-sequential-thinking"],
+    "transport": "stdio",
+    "description": "Improve agent reasoning by enforcing a step-by-step thinking protocol."
+  }
+]

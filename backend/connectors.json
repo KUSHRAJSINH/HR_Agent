@@ -1,0 +1,25 @@
+[
+  {
+    "id": "personal-agent",
+    "name": "Personal Agent",
+    "command": "python",
+    "args": [
+      "server.py"
+    ],
+    "transport": "stdio",
+    "status": "connected",
+    "tools": []
+  },
+  {
+    "id": "github-server",
+    "name": "Github Server",
+    "command": "npx",
+    "args": [
+      "-y",
+      "@modelcontextprotocol/server-github"
+    ],
+    "transport": "stdio",
+    "status": "pending",
+    "tools": []
+  }
+]

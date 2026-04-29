@@ -183,6 +183,7 @@ async def list_tools():
     return {"tools": agent_service.get_tools()}
 
 
+
 # --- Connector Endpoints ---
 
 @app.get("/connectors/catalog")
